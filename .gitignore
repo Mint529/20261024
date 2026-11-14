@@ -1,0 +1,21 @@
+# Visual Studio 缓存与编译产物，不进仓库
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.suo
+*.user
+*.db
+*.opendb
+*.ipch
+*.vsidx
