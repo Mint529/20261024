@@ -1,17 +1,17 @@
 {
- "versionCode": 22,
- "versionName": "2.2",
- "notes": "我的学校只保留合肥理工学院，删去其他学校选项。",
+ "versionCode": 23,
+ "versionName": "2.3",
+ "notes": "修课表和成绩不显示（首屏渲染中断）；学习栏新增期末考试（5场+倒计时）；全面回归测试。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=2fa5ac87",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=2fa5ac87",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=2fa5ac87",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=2fa5ac87",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=2fa5ac87"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=11177cfe",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=11177cfe",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=11177cfe",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=11177cfe",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=11177cfe"
  ],
- "sha256": "2fa5ac8760e449976665aae32dccb118428e0a3c1d8c4e66947f7709732000c6",
- "size": 132969,
+ "sha256": "11177cfe9fe960944d6ab0cb02cf45d57860e4ecce1ef9c33911388f4d5bd261",
+ "size": 137065,
  "publishedAt": "2026-12-30",
  "force": false
 }
