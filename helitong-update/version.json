@@ -1,15 +1,15 @@
 {
- "versionCode": 18,
- "versionName": "1.8",
- "notes": "全面体检修复版：页面不再动不动跳回顶部、打字不被冲掉、数据损坏不白屏、身份码/拨号/外链跳转失败有兜底、返回键先关弹窗、表单乱填有拦截、短信权限只问一次。",
+ "versionCode": 19,
+ "versionName": "1.9",
+ "notes": "GitHub进修版：新增番茄专注（进度环+按天统计）、习惯打卡（连续天数）、今日空档、分阶段上课提醒、周课量柱状图。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
   "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
   "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64"
  ],
- "sha256": "3cd643d4c1a29cf1747f01d6ea2faaa68d07a7479231f489bab0d78b00caf1d5",
- "size": 301430,
+ "sha256": "3243475ca6e40d70f97c49ad155858abf489cdd14c5078471ec7dbb64ca506b5",
+ "size": 305526,
  "publishedAt": "2026-12-30",
  "force": false
 }
