@@ -1,8 +1,15 @@
 {
- "versionCode": 15,
- "versionName": "1.5",
- "notes": "洗衣机批量添加：登录胖乖后一键拉取整栋机器，不用逐台粘链接。\n其他功能保持不变。",
+ "versionCode": 16,
+ "versionName": "1.6",
+ "notes": "更新下载加速：优先走国内镜像、原站兜底，下载显示进度百分比。\n检查更新也自动换源，超时不用干等。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
+ "apkUrls": [
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64"
+ ],
+ "sha256": "0498665f1857bbf1dd206f0e959a9a3b14775c9b001c8ba7b20e4ee8908ddc32",
+ "size": 297334,
  "publishedAt": "2026-12-30",
  "force": false
 }
