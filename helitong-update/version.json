@@ -1,14 +1,14 @@
 {
- "versionCode": 16,
- "versionName": "1.6",
- "notes": "更新下载加速：优先走国内镜像、原站兜底，下载显示进度百分比。\n检查更新也自动换源，超时不用干等。",
+ "versionCode": 17,
+ "versionName": "1.7",
+ "notes": "修复胖乖生活按钮点击没反应：点胖乖直接打开支付宝，订单导入/登录/刷新都有即时提示和错误说明。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
   "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
   "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64"
  ],
- "sha256": "0498665f1857bbf1dd206f0e959a9a3b14775c9b001c8ba7b20e4ee8908ddc32",
+ "sha256": "57d573217817f30607a93e340cd11bf0b4cc1fead418e7f9d7f771b51e1ef4a1",
  "size": 297334,
  "publishedAt": "2026-12-30",
  "force": false
