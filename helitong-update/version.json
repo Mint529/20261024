@@ -1,15 +1,17 @@
 {
- "versionCode": 19,
- "versionName": "1.9",
- "notes": "GitHub进修版：新增番茄专注（进度环+按天统计）、习惯打卡（连续天数）、今日空档、分阶段上课提醒、周课量柱状图。",
+ "versionCode": 20,
+ "versionName": "2.0",
+ "notes": "下载加速版：安装包从299KB瘦身到130KB（图标优化），更新改为多源并行竞速，谁快用谁；检查更新也并行问多个镜像。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=13861793",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793"
  ],
- "sha256": "3243475ca6e40d70f97c49ad155858abf489cdd14c5078471ec7dbb64ca506b5",
- "size": 305526,
+ "sha256": "13861793c3261efd77e97f93098a1e76c08c2911d42fab7a6f2057ba5d434ddb",
+ "size": 132969,
  "publishedAt": "2026-12-30",
  "force": false
 }
