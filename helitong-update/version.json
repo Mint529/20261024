@@ -1,16 +1,16 @@
 {
- "versionCode": 20,
- "versionName": "2.0",
- "notes": "下载加速版：安装包从299KB瘦身到130KB（图标优化），更新改为多源并行竞速，谁快用谁；检查更新也并行问多个镜像。",
+ "versionCode": 21,
+ "versionName": "2.1",
+ "notes": "GitHub进修版：新增复习卡（间隔重复背单词/知识点）、记账（月预算信封）、护眼20-20-20+喝水计数；下载多源竞速+包体130KB。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=13861793",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=13861793"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=be6b3ff4",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4"
  ],
- "sha256": "13861793c3261efd77e97f93098a1e76c08c2911d42fab7a6f2057ba5d434ddb",
+ "sha256": "be6b3ff4dfc2a394c2ccadc06fd1393bcf13b112d8f2ba5d74aac59d9635fef5",
  "size": 132969,
  "publishedAt": "2026-12-30",
  "force": false
