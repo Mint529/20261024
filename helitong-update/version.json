@@ -1,15 +1,15 @@
 {
- "versionCode": 17,
- "versionName": "1.7",
- "notes": "修复胖乖生活按钮点击没反应：点胖乖直接打开支付宝，订单导入/登录/刷新都有即时提示和错误说明。",
+ "versionCode": 18,
+ "versionName": "1.8",
+ "notes": "全面体检修复版：页面不再动不动跳回顶部、打字不被冲掉、数据损坏不白屏、身份码/拨号/外链跳转失败有兜底、返回键先关弹窗、表单乱填有拦截、短信权限只问一次。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
   "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
   "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64"
  ],
- "sha256": "57d573217817f30607a93e340cd11bf0b4cc1fead418e7f9d7f771b51e1ef4a1",
- "size": 297334,
+ "sha256": "3cd643d4c1a29cf1747f01d6ea2faaa68d07a7479231f489bab0d78b00caf1d5",
+ "size": 301430,
  "publishedAt": "2026-12-30",
  "force": false
 }
