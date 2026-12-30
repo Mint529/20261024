@@ -1,16 +1,16 @@
 {
  "versionCode": 21,
  "versionName": "2.1",
- "notes": "GitHub进修版：新增复习卡（间隔重复背单词/知识点）、记账（月预算信封）、护眼20-20-20+喝水计数；下载多源竞速+包体130KB。",
+ "notes": "GitHub进修版：新增复习卡（间隔重复背单词/知识点）、记账（月预算信封）、护眼20-20-20+喝水计数；下载多源竞速+包体130KB，修复下载进度冻结。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=be6b3ff4",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=be6b3ff4"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=4d1a3a8e",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=4d1a3a8e",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=4d1a3a8e",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=4d1a3a8e",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=4d1a3a8e"
  ],
- "sha256": "be6b3ff4dfc2a394c2ccadc06fd1393bcf13b112d8f2ba5d74aac59d9635fef5",
+ "sha256": "4d1a3a8e9b29498b68970c6ae96d4c96201dd0615c8538a4efa0561896df5274",
  "size": 132969,
  "publishedAt": "2026-12-30",
  "force": false
