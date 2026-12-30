@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "1.4",
- "notes": "应用内更新开通：以后有新版在 App 里点更新就能下载安装。\n身份码跳转等功能保持不变。",
+ "versionCode": 15,
+ "versionName": "1.5",
+ "notes": "洗衣机批量添加：登录胖乖后一键拉取整栋机器，不用逐台粘链接。\n其他功能保持不变。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "publishedAt": "2026-12-30",
  "force": false
