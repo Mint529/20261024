@@ -1,16 +1,16 @@
 {
- "versionCode": 32,
- "versionName": "3.2",
- "notes": "「今日要紧」改成有事才出现：没考试、没逾期/今天/明天截止的作业时首页不显示这一块，有要紧事才置顶提醒。覆盖安装数据保留。",
+ "versionCode": 33,
+ "versionName": "3.3",
+ "notes": "首页问候卡加天气和生活建议（学校所在地巢湖黄麓，数据来源Open-Meteo）：当前温度、今天最高最低、降水概率，冷了提醒厚外套、有雨提醒带伞。「今日要紧」没事时不显示，有事才置顶。覆盖安装数据保留。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=1c551be5",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=33c26f68",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=33c26f68",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=33c26f68",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=33c26f68",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=33c26f68"
  ],
- "sha256": "1c551be5f5483e4ae602270710752fc106fa079a952be6ba3994a0d080ae46d6",
+ "sha256": "33c26f68770780250137d0f96799ae94faed9b176221c1d5f525d313c9e5b7d2",
  "size": 153449,
  "publishedAt": "2026-12-31",
  "force": false
