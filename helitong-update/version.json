@@ -1,16 +1,16 @@
 {
- "versionCode": 28,
- "versionName": "2.8",
- "notes": "进修新领域版：宿舍物品保质期（快到期排前面、过期标红）；睡眠周期计算器（按起床时间倒推几点睡）；密码强度自查（只在本机算、不保存）；期末考试可复制成 .ics 日历导入手机日历。",
+ "versionCode": 29,
+ "versionName": "2.9",
+ "notes": "进修新领域版：论文字数统计（粘贴即算、对照目标字数）；绩点试算（预估分数算加权绩点）；AA分账（宿舍聚餐每人多少、复制发群）；呼吸放松（吸气4秒屏息4秒呼气6秒）。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=7221cd98",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=7221cd98",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=7221cd98",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=7221cd98",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=7221cd98"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=f70ac8ef",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef"
  ],
- "sha256": "7221cd98d3e81d48ad3b6f30b337c77c184a3f0f457dc7f6ff02a2fc1fcc98fe",
+ "sha256": "f70ac8efa14a79ebf8a8d1f485402705b8d40b934b26af88f3576a8b8c7cb596",
  "size": 145257,
  "publishedAt": "2026-12-31",
  "force": false
