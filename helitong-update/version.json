@@ -1,17 +1,17 @@
 {
- "versionCode": 26,
- "versionName": "2.6",
- "notes": "GitHub进修版：新增今日三件事（预计用时、没做完明天自动带过来）、学习等级XP、速记笔记（标签/搜索/Markdown导出）；含v2.5课表成绩自动恢复与官网新公告。",
+ "versionCode": 27,
+ "versionName": "2.7",
+ "notes": "全面查bug修复版：宫格排序/隐藏不再每次打开被清空；旧备份/导入的错类型数据不再导致课表成绩白屏或按钮没反应；食堂评分、校历事项、成绩快照等异常数据自动清洗；课程名带引号也能保存笔记。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=cb383cc9",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=cb383cc9",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=cb383cc9",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=cb383cc9",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=cb383cc9"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=e4f71d04",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=e4f71d04",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=e4f71d04",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=e4f71d04",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=e4f71d04"
  ],
- "sha256": "cb383cc97e56a0f3296390234d35c674ead663c7429020d4a56e18c002b5e8bc",
- "size": 137065,
+ "sha256": "e4f71d04fbfb2b0afe0cf2271c140b461a92da6245a9c60cc2537614db8336aa",
+ "size": 141161,
  "publishedAt": "2026-12-31",
  "force": false
 }
