@@ -1,16 +1,16 @@
 {
- "versionCode": 31,
- "versionName": "3.1",
- "notes": "改名「合理一下」+首页「今日要紧」：今天考试、逾期/今天/明天截止的作业一打开就置顶显示，带具体时间和还剩多久，按标题首字母排；放久了的快递也会提醒。覆盖安装数据保留。",
+ "versionCode": 32,
+ "versionName": "3.2",
+ "notes": "「今日要紧」改成有事才出现：没考试、没逾期/今天/明天截止的作业时首页不显示这一块，有要紧事才置顶提醒。覆盖安装数据保留。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=df3e0623",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=1c551be5",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=1c551be5"
  ],
- "sha256": "df3e0623067c950c43444bed28d7132e055df9993a1049ea7a35976807946185",
+ "sha256": "1c551be5f5483e4ae602270710752fc106fa079a952be6ba3994a0d080ae46d6",
  "size": 153449,
  "publishedAt": "2026-12-31",
  "force": false
