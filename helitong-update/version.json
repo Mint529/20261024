@@ -1,17 +1,17 @@
 {
- "versionCode": 29,
- "versionName": "2.9",
- "notes": "进修新领域版：论文字数统计（粘贴即算、对照目标字数）；绩点试算（预估分数算加权绩点）；AA分账（宿舍聚餐每人多少、复制发群）；呼吸放松（吸气4秒屏息4秒呼气6秒）。",
+ "versionCode": 30,
+ "versionName": "3.0",
+ "notes": "快递短信补收修复：App关着也能收到取件短信，下次打开自动补上；生活页快递区新增「同步最近快递短信」，授权后补同步最近14天漏收的取件码。更新后请点一次这个按钮并允许短信权限。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=f70ac8ef",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=f70ac8ef"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=50685a40",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40"
  ],
- "sha256": "f70ac8efa14a79ebf8a8d1f485402705b8d40b934b26af88f3576a8b8c7cb596",
- "size": 145257,
+ "sha256": "50685a40db746702a8bfb9b37895601788f477e9bbe51408b5f88465230e0fa9",
+ "size": 149353,
  "publishedAt": "2026-12-31",
  "force": false
 }
