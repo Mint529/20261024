@@ -1,17 +1,17 @@
 {
- "versionCode": 30,
- "versionName": "3.0",
- "notes": "快递短信补收修复：App关着也能收到取件短信，下次打开自动补上；生活页快递区新增「同步最近快递短信」，授权后补同步最近14天漏收的取件码。更新后请点一次这个按钮并允许短信权限。",
+ "versionCode": 31,
+ "versionName": "3.1",
+ "notes": "改名「合理一下」+首页「今日要紧」：今天考试、逾期/今天/明天截止的作业一打开就置顶显示，带具体时间和还剩多久，按标题首字母排；放久了的快递也会提醒。覆盖安装数据保留。",
  "apkUrl": "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64",
  "apkUrls": [
-  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40",
-  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40",
-  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=50685a40",
-  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=50685a40"
+  "https://gh-proxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623",
+  "https://ghproxy.com/https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623",
+  "https://cdn.jsdelivr.net/gh/Mint529/20261024@main/helitong-update/campus.apk.b64?v=df3e0623",
+  "https://raw.githubusercontent.com/Mint529/20261024/main/helitong-update/campus.apk.b64?v=df3e0623"
  ],
- "sha256": "50685a40db746702a8bfb9b37895601788f477e9bbe51408b5f88465230e0fa9",
- "size": 149353,
+ "sha256": "df3e0623067c950c43444bed28d7132e055df9993a1049ea7a35976807946185",
+ "size": 153449,
  "publishedAt": "2026-12-31",
  "force": false
 }
